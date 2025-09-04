@@ -89,4 +89,4 @@ Connect it to your own data source (Excel, SharePoint, Dataverse).
 
 Export app metadata to GitHub using Power Platform CLI for full ALM.
 
-✍️ Author: Your Name
+Author: Tharuna Sri Gatti
